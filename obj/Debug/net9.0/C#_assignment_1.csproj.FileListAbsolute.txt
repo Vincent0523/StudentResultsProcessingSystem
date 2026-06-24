@@ -1,0 +1,14 @@
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\bin\Debug\net9.0\C#_assignment_1.exe
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\bin\Debug\net9.0\C#_assignment_1.deps.json
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\bin\Debug\net9.0\C#_assignment_1.runtimeconfig.json
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\bin\Debug\net9.0\C#_assignment_1.dll
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\bin\Debug\net9.0\C#_assignment_1.pdb
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\C#_assignment_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\C#_assignment_1.AssemblyInfoInputs.cache
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\C#_assignment_1.AssemblyInfo.cs
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\C#_assignment_1.csproj.CoreCompileInputs.cache
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\C#_assignment_1.dll
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\refint\C#_assignment_1.dll
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\C#_assignment_1.pdb
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\C#_assignment_1.genruntimeconfig.cache
+C:\Users\Na me\OneDrive\Documents\Project\StudentInfoSystem\obj\Debug\net9.0\ref\C#_assignment_1.dll
